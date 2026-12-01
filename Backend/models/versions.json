@@ -1,0 +1,7 @@
+{
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "tensorflow": "2.21.0",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+}
